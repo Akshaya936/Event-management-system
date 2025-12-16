@@ -1,3 +1,6 @@
+This my college project Event managemnet System did in my 3rd sem
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
